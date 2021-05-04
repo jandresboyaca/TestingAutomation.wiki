@@ -12,8 +12,10 @@ Minimo 5 escenarios
 
 # Recuros
 
-Escenarios -> inventario de pruebas 
+Escenarios -> inventario de pruebas
+<br> 
 issues -> https://github.com/jandresboyaca/TestingAutomation/issues
+<br> 
 repositorio ->  https://github.com/jandresboyaca/TestingAutomation
 
 # Detalle funcionalidades en README
