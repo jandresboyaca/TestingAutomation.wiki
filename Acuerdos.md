@@ -3,14 +3,14 @@ Funcionalidades  (4 Funcionalidades )
 Minimo 5 escenarios
 	Kraken (5) - Cypress (5)
 
-#Asignaciones 
+# Asignaciones 
 
 - Post  -> Juan 
 - Paginas -> Andres  L
 - Tags -> Andres B
 - Members -> Carlos 
 
-#Recuros
+# Recuros
 
 Escenarios -> inventario de pruebas 
 issues -> https://github.com/jandresboyaca/TestingAutomation/issues
