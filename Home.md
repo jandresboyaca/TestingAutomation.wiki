@@ -5,7 +5,7 @@ Welcome to the TestingAutomation wiki!
 3. git clone https://github.com/jandresboyaca/TestingAutomation.git
 4. cd  TestingAutomation
 5. npm i
-6. cypress run
+6. node_modules/.bin/cypress run
 7. **enjoy it :)**
 
 
