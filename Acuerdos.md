@@ -8,7 +8,7 @@ Minimo 5 escenarios
 - Post  -> Juan 
 - Paginas -> Andres  L
 - Tags -> Andres B
-- Members -> Carlos 
+- Staff -> Carlos 
 
 # Recuros
 
@@ -23,14 +23,14 @@ repositorio ->  https://github.com/jandresboyaca/TestingAutomation
 - Post  -> Juan 
 - Paginas -> Andres  L
 - Tags -> Andres B
-- Members -> Carlos
+- Staff -> Carlos
 
 # Detallar el escenario en README  *Validar si se puede realizar en la wiki
 
 - Post  -> Juan 
 - Paginas -> Andres  L
 - Tags -> Andres B
-- Members -> Carlos
+- Staff -> Carlos
 
 
 # Analisis de pro y contras de las herramientas
