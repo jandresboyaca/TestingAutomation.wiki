@@ -13,7 +13,7 @@
  
 
 ## Pros. Kraken
-
+1. Permite la ejecución de descripciones funcionales en texto plano (Given When Then) como test automáticos de aceptación, el enfoque BDD ayuda a  acercar la capa de negocio a la capa de tecnologica.
 
 ## Contras. Kraken
 
