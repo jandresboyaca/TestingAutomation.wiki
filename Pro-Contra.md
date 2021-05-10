@@ -17,7 +17,7 @@
 ## Pros. Kraken
 
 1. Permite la ejecución de descripciones funcionales en texto plano (Given When Then) como test automáticos de aceptación, el enfoque BDD ayuda a acercar la capa de negocio a la capa tecnológica.
-2. Realizar pruebas para aplicaciones móviles para Android
+2. Soporta pruebas para aplicaciones móviles para Android
 
 ## Contras. Kraken
 
