@@ -24,3 +24,26 @@
 1. Herramienta experimental
 2. Poca documentación
 3. El consolidado del reporte no es fácil de leer
+
+## Pros. ResembleJs
+
+1. Permite realizar análisis VTR sobre las imágenes obtenidas de una regresión
+2. Es posible lanzar procesos asíncronamente por la naturalidad de Java Script
+3. Es posible enlazar funciones de reporte indexado en HTML
+
+## Contras. ResembleJs
+
+1. Ordenamiento de los resultados
+2. Facilidad de Análisis de los resultados
+3. Manejo de Promesas y Callbacks
+
+## Pros. BackstopJs
+
+1. Presentación de los reportes VTR
+2. Cantidad de utilidades de la herramienta
+3. Construcción Natural en Java Script
+
+## Contras. BackstopJs
+
+1. Lectura de Resultados de grandes comparaciones
+2. Creación de informes unificados
