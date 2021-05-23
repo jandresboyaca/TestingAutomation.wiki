@@ -26,13 +26,13 @@ _Para mas informacion de como ejecutar revisar el readme de tags._
 Dentro de los scripts de datos se hace uso de la misma funcion mostrada previamente pero en este caso , la data se genera una vez el escenario se va ejecutar.
 ![image](https://user-images.githubusercontent.com/31944043/119271004-1f1edd80-bbc5-11eb-9e95-93e978539484.png)
 
-Antes de realizar el export de la data se puebla un arreglo de datos con los datos generados en el momento antes de ejecutar la prueba.
+Antes de realizar el export de la data se llena un arreglo de datos con los datos generados en el momento antes de ejecutar la prueba.
 
 
 ### Datos aleatorios
 #### Tags
 Dentro de los scrips de datos esta vez la iteracion de la pila se genera con faker pero esta vez no se retorna el valor si no la funcion misma, de esta manera cuando sean aleatorios no se llamaran el valor si no la funcion.
-
+<br>
 ![image](https://user-images.githubusercontent.com/31944043/119271116-b5eb9a00-bbc5-11eb-9cd2-04af63fa53ad.png)
 
 # Generación de escenarios con Cucumber-WebDriverIo
