@@ -16,6 +16,7 @@ Para los escenarios se generaron los siguientes datos
 
 #### Tags
 Dentro de la suit de tags se encuentra el path data en el cual se encuentran 2 elementos uno para data valida y el siguiente para data invalida. El cual es un scrip el cual genera la data usando una pila como contador y funciones de faker previamente definidas.
+
 ![image](https://user-images.githubusercontent.com/31944043/119270931-c7807200-bbc4-11eb-8ac2-212fb4aebb34.png)
 
 _Para mas informacion de como ejecutar revisar el readme de tags._
