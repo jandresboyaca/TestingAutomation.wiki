@@ -14,3 +14,40 @@ Para Cucumber utilizamos el apilado de datos proporcionado por los `Scenario Out
 
 Los datos a priori dentro de la herramienta podemos definirlos en la tabla proporcionada en `Examples:`, para los diferentes escenarios desarrollados podremos ver data generada a priori de la siguiente manera: 
 
+```bash
+    Examples:
+      | SLUG  |
+      | slug1 |
+
+    Examples:
+      | NAME  |
+      | Prueba1 |
+```
+### Datos aleatorios
+
+Para la generación de los datos aleatorios en Cucumber hicimos uso de la librería ` "faker": "^5.5.3" ` , ya que esta nos permite generar cadenas de texto de forma aleatoria y por medio de ellas construir (nombres, tags y correos), también esta herramienta puede proporcionar generación de fechas aleatorias, números entre otras; debido a que la cantidad de filas que tengamos en las tablas `Examples:` define la cantidad de veces que será ejecutado nuestra funcionalidad incluimos en las tablas data con el numero de veces que queremos que se ejecute la funcionalidad así:
+
+```bash
+    Examples:
+      | ID |
+      | 1 |
+      | 2 |
+```
+
+Y dentro del step definitions hacemos uso del método aleatorio de faker:
+
+```bash
+function generateFaker(ids) {
+    return faker.name.firstName().toLowerCase() + faker.name.lastName().toLowerCase() + ids + "@test.com";
+}
+```
+
+### Datos Dinamicos
+
+Para poder crear el pool de datos (pseudo) aleatorio dinámico hacemos uso de las dos funcionalidades definidas anteriormente ya que indexamos datos aleatorios en escenarios definidos a priori de la siguiente forma: 
+
+```bash
+    Examples:
+      | EMAIL  | ID |
+      | prueba11@test.com | 1 |
+```
