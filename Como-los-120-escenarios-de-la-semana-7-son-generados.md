@@ -24,6 +24,7 @@ _Para mas informacion de como ejecutar revisar el readme de tags._
 ### Datos pseudo aleatorios
 #### Tags
 Dentro de los scripts de datos se hace uso de la misma funcion mostrada previamente pero en este caso , la data se genera una vez el escenario se va ejecutar.
+<br>
 ![image](https://user-images.githubusercontent.com/31944043/119271004-1f1edd80-bbc5-11eb-9e95-93e978539484.png)
 
 Antes de realizar el export de la data se llena un arreglo de datos con los datos generados en el momento antes de ejecutar la prueba.
