@@ -1,3 +1,39 @@
+
+# Generación de escenarios con Faker
+
+## Descripción de la herramienta
+
+Faker es una de las herramientas más conocidas entre las opciones que existen para generar datos falsos de forma automática dentro de una aplicación.
+
+### Uso de la herramienta
+
+Para cypress se realizo la utilización de los datos que genera faker dentro de su API de opciones.
+Para los escenarios se generaron los siguientes datos
+* Tags -> 30 estrategias por 3 escenarios cada uno con los 10 tipos de cada estrategia entrategias (90 total)
+
+
+### Datos a priori
+
+#### Tags
+Dentro de la suit de tags se encuentra el path data en el cual se encuentran 2 elementos uno para data valida y el siguiente para data invalida. El cual es un scrip el cual genera la data usando una pila como contador y funciones de faker previamente definidas.
+![image](https://user-images.githubusercontent.com/31944043/119270931-c7807200-bbc4-11eb-8ac2-212fb4aebb34.png)
+
+_Para mas informacion de como ejecutar revisar el readme de tags._
+
+### Datos pseudo aleatorios
+#### Tags
+Dentro de los scripts de datos se hace uso de la misma funcion mostrada previamente pero en este caso , la data se genera una vez el escenario se va ejecutar.
+![image](https://user-images.githubusercontent.com/31944043/119271004-1f1edd80-bbc5-11eb-9e95-93e978539484.png)
+
+Antes de realizar el export de la data se puebla un arreglo de datos con los datos generados en el momento antes de ejecutar la prueba.
+
+
+### Datos aleatorios
+#### Tags
+Dentro de los scrips de datos esta vez la iteracion de la pila se genera con faker pero esta vez no se retorna el valor si no la funcion misma, de esta manera cuando sean aleatorios no se llamaran el valor si no la funcion.
+
+![image](https://user-images.githubusercontent.com/31944043/119271116-b5eb9a00-bbc5-11eb-9cd2-04af63fa53ad.png)
+
 # Generación de escenarios con Cucumber-WebDriverIo
 
 ## Descripción de la herramienta
