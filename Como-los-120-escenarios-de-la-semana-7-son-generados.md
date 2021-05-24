@@ -10,6 +10,7 @@ Faker es una de las herramientas más conocidas entre las opciones que existen p
 Para cypress se realizo la utilización de los datos que genera faker dentro de su API de opciones.
 Para los escenarios se generaron los siguientes datos
 * Tags -> 30 estrategias por 3 escenarios cada uno con los 10 tipos de cada estrategia entrategias (90 total)
+* Pages -> 30 estrategias por 2 escenarios cada uno con los 10 tipos de cada estrategia entrategias (60 total)
 
 
 ### Datos a priori
@@ -19,7 +20,13 @@ Dentro de la suit de tags se encuentra el path data en el cual se encuentran 2 e
 
 ![image](https://user-images.githubusercontent.com/31944043/119270931-c7807200-bbc4-11eb-8ac2-212fb4aebb34.png)
 
-_Para mas informacion de como ejecutar revisar el readme de tags._
+_Para mas informacion de como ejecutar revisar el readme de tags._ [tags read.me](https://github.com/jandresboyaca/TestingAutomation/blob/main/cypress/integration/tags/README.md)
+
+
+#### Pages
+Dentro de la suit de pages se encuentra el path data-pool en el cual se encuentra el archivo "data-pool.js", el cual genera la data usando las funciones de faker previamente definidas.
+
+_Para mas informacion de como ejecutar revisar el readme de pages._ [pages read.me](https://github.com/jandresboyaca/TestingAutomation/blob/main/cypress/integration/pages/README.md)
 
 ### Datos pseudo aleatorios
 #### Tags
