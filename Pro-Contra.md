@@ -45,5 +45,4 @@
 
 ## Contras. BackstopJs
 
-1. Lectura de Resultados de grandes comparaciones
-2. Creación de informes unificados
+1. Aun que cuenta con una documentación grande algunas veces llega a ser poco concisa 
